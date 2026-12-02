@@ -6,7 +6,6 @@
 
 ## How to Run
 ```bash
-git clone https://github.com/shubhambharadwaj9876/my_first_repo.git
+git clone [https://github.com/shubhambharadwaj9876/my_first_repo.git](https://github.com/shubhambharadwaj9876/my_first_repo.git)
 cd my_first_repo
 python3 src/main.py
-```
